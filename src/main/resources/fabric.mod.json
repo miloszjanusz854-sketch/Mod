@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "szybkiepalce",
+  "version": "1.0.0",
+  "name": "Szybkie Palce",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.szybkiepalce.SzybkiePalce"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "fabric-api": "*" }
+}
